@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Redaction+35:ital,wght@0,400;0,700;1,400&display=swap');
+body{
+      font-family: "Redaction 35", serif;
+    font-family: 'Arial', sans-serif;
+    background-color: rgb(181, 181, 181);
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+ h1{
+  font-family: "Redaction 35", serif;
+    color:  #883015;
+    padding-bottom:  5px;
+}
+
+.grey p{
+     font-family: "Redaction 35", serif;
+    color: #666;
+    font-size: 18px;
+   padding-bottom: 20px;
+}
+
+
+.menu-container{
+    
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+   
+}
+
+
+.card img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius:  10px;
+}
+
+.card{
+     font-family: "Redaction 35", serif;
+    background-color: white;
+    width: 250px;
+    margin:  15px;
+    border-radius:  15px;
+    box-shadow:  4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    
+}
+
+
+.card:hover{
+    transform: translateY(-8px);
+}
+
+
+.card h3{
+      font-family: "Redaction 35", serif;
+    color: #333;
+    margin:  15px 0 5px 0;
+}
+
+.card p{
+      font-family: "Redaction 35", serif;
+    color: #776;
+    font-size: 14px;
+}
